@@ -1,0 +1,20 @@
+{
+  "$comment": "Source of truth for /music/. Edit this file, then run: node tools/build-music.mjs. A release becomes playable only when status is \"published\" AND media has a verified https URL. See docs/music-media.md.",
+  "catalogue": {
+    "title": "Music Videos",
+    "indexable": false
+  },
+  "releases": [
+    { "slug": "patna-wali-muskaan-urban-club-mix", "title": "Patna Wali Muskaan (Urban Club Mix)", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "tere-naam-pe", "title": "तेरे नाम पे", "lang": "hi", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "kadak-chai-ya-salaam", "title": "Kadak Chai — Ya Salaam", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "old-delhi-chai", "title": "Old Delhi Chai", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "heer-di-lammi-tor", "title": "Heer Di Lammi Tor", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "still-inside-the-blue", "title": "Still Inside the Blue", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "already-won", "title": "Already Won", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "under-the-desert-stars", "title": "Under the Desert Stars", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "pays-for-the-beer", "title": "Pays for the Beer", "lang": "en", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "tum-kab-aaoge", "title": "तुम कब आओगे", "lang": "hi", "status": "media-pending", "media": null, "poster": null, "description": null },
+    { "slug": "saare-veham-gaad", "title": "सारे वहम गाड़", "lang": "hi", "status": "media-pending", "media": null, "poster": null, "description": null }
+  ]
+}
