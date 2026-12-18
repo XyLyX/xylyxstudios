@@ -1,0 +1,6 @@
+# Music video catalogue: keep out of search indexes until playable media is
+# attached and published. Remove these two blocks only when going live (see docs/music-media.md).
+/music
+  X-Robots-Tag: noindex, nofollow
+/music/*
+  X-Robots-Tag: noindex, nofollow

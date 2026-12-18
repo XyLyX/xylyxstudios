@@ -1,0 +1,38 @@
+/* /music/ catalogue and release pages. Builds on the site tokens in /style.css. */
+.m-notice{max-width:62ch;border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:8px;background:var(--panel);padding:12px 16px;font-size:14px;margin-bottom:26px}
+.m-grid{list-style:none;padding:0;margin:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.m-card-link{display:flex;flex-direction:column;height:100%;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--panel);transition:border-color .15s,transform .15s}
+.m-card-link:hover{border-color:var(--cyan)}
+.m-card-link:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.m-card-link:hover{transform:translateY(-2px)}}
+.m-card-body{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px;flex:1}
+.m-card-body .eyebrow{margin:0}
+.m-card-title{font-size:21px;font-weight:750;line-height:1.2;letter-spacing:-.02em;color:var(--text)}
+.m-status{align-self:flex-start;display:inline-block;margin-top:auto;padding:3px 9px;border:1px dashed var(--line);border-radius:999px;font:600 11px/1.6 ui-monospace,monospace;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.m-status.is-live{border:1px solid var(--cyan);color:var(--cyan)}
+.m-hero .m-status{margin:0 0 18px}
+.m-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.m-placeholder{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:18px;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 15%,hsl(var(--h) 85% 62% / .45),transparent 45%),
+    radial-gradient(circle at 10% 110%,hsl(calc(var(--h) + 60) 80% 60% / .35),transparent 50%),
+    repeating-linear-gradient(90deg,#ffffff08 0 1px,transparent 1px 28px),
+    repeating-linear-gradient(0deg,#ffffff08 0 1px,transparent 1px 28px),
+    #0d111c}
+.m-placeholder .m-ph-num{bottom:auto;left:auto;position:absolute;top:10px;right:16px;font:800 clamp(38px,6vw,64px)/1 system-ui,sans-serif;letter-spacing:-.06em;color:#ffffff1f}
+.m-placeholder .m-ph-title{position:static;font-size:clamp(18px,2.4vw,26px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--text);text-shadow:0 2px 14px #0009;max-width:90%}
+.m-hero .m-placeholder .m-ph-title{font-size:clamp(24px,3.4vw,40px)}
+.m-placeholder .m-ph-tag{position:static;font:600 10px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--muted)}
+.m-player-pending{width:min(100%,800px);aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4px;padding:24px;border:1px dashed var(--line);border-radius:12px;background:var(--panel);margin-bottom:16px}
+.m-player-pending p{max-width:46ch;margin:0}
+.m-pending-title{font-size:20px;font-weight:750;color:var(--text)!important;margin-bottom:6px!important}
+.m-video{border-radius:12px}
+.m-crumb{margin:0 0 6px;font-size:14px}
+.m-crumb a{color:var(--muted)}
+.m-crumb a:hover{color:var(--cyan)}
+.m-hero{padding-block:20px 34px}
+.m-pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-block:22px}
+.m-pager a{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:6px;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px;max-width:100%}
+.m-pager a:hover{border-color:var(--cyan)}
+.m-pager-label{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+@media(max-width:720px){.m-player-pending{aspect-ratio:auto;min-height:200px}}
