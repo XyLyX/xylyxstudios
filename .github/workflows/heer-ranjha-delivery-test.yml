@@ -1,0 +1,34 @@
+name: Verify Artlist video delivery
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: 'Temporary direct HTTPS URL to one completed Artlist MP4 (do not use Artlist page URL)'
+        required: true
+        type: string
+jobs:
+  transfer-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Download video and verify
+        env:
+          SOURCE_URL: ${{ inputs.source_url }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          curl --fail --location --retry 3 --connect-timeout 20 --max-time 600 --silent --show-error "$SOURCE_URL" -o output/Heer_Ranjha_Delivery_Test.mp4
+          test "$(stat -c%s output/Heer_Ranjha_Delivery_Test.mp4)" -gt 100000
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height -of default=noprint_wrappers=1 output/Heer_Ranjha_Delivery_Test.mp4
+          ffmpeg -v error -i output/Heer_Ranjha_Delivery_Test.mp4 -f null -
+          sha256sum output/Heer_Ranjha_Delivery_Test.mp4 > output/SHA256SUMS.txt
+      - name: Upload verified MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: heer-ranjha-delivery-test
+          path: output/
+          retention-days: 7
+          if-no-files-found: error
