@@ -66,3 +66,7 @@ For an MP4, supply the matching original-language caption track under media.capt
 - DistroKid synced lyrics: https://support.distrokid.com/hc/en-us/articles/360039436134-How-Do-I-Get-Synced-lyrics-for-My-Songs
 - DistroKid delivery destinations: https://support.distrokid.com/hc/en-us/articles/360039436194-Where-Will-My-Lyrics-Show-Up
 - DistroKid formatting: https://support.distrokid.com/hc/en-us/articles/360050506673-Correcting-Rejected-Lyrics
+
+## Continuous operational gate
+
+Use the [all-platform release checklist](all-platform-release-checklist.md) and private per-master receipt for every new release and catalogue backfill. Run `node tools/check-release-readiness.mjs --preflight /private/receipt.json` before uploading and `--complete` with the same receipt after each planned destination is confirmed visible. These checks enforce evidence-field consistency; they do not replace listening review or actual platform verification.
