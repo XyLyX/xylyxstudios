@@ -7,10 +7,12 @@
 // - A <video>/<iframe> player is rendered ONLY when status is "published" and media is valid.
 // - "published" with missing or invalid media is a hard error: no broken players ship.
 // - Every page is noindex unless catalogue.indexable is true AND the page has playable media.
+// - Publication also requires lyrics verified for the exact master (or an explicit instrumental declaration).
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { validateLyrics, renderLyrics } from "./lyrics.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = join(root, "music", "releases.json");
@@ -51,6 +53,7 @@ const releases = manifest.releases.map((r, i) => {
   if (r.poster && !isHttps(r.poster) && !String(r.poster).startsWith("/assets/")) errors.push(`${r.slug}: poster must be https or /assets/...`);
   const mediaOk = r.media ? validMedia(r) : false;
   if (r.status === "published" && !mediaOk) errors.push(`${r.slug}: status "published" requires valid media`);
+  errors.push(...validateLyrics(r));
   const playable = r.status === "published" && mediaOk;
   return { ...r, n: i + 1, playable, hue: Math.round((i * 360) / manifest.releases.length + 190) % 360 };
 });
@@ -158,6 +161,7 @@ ${r.description ? `<p class="lead">${esc(r.description)}</p>` : ""}
 <h2 id="watch">Watch the music video</h2>
 ${player(r)}
 </section>
+${renderLyrics(r)}
 ${pager}
 </main>
 ` + foot;

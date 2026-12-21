@@ -70,9 +70,12 @@ Edit the release in `music/releases.json`:
 "media": { "type": "youtube", "id": "XXXXXXXXXXX" }
 ```
 
+Before publication, add the master-specific verified lyric record (or explicit reviewed instrumental declaration). The generator now requires lyric text, timing review, and caption evidence for published vocal releases. See [mandatory lyrics release standard](lyrics-release-policy.md) for manifest schema and destination checklist.
+
 Then regenerate the pages:
 
 ```sh
+node tools/test-lyrics.mjs          # validate lyrics gate and rendering
 node tools/build-music.mjs --check   # validate only
 node tools/build-music.mjs           # write music/**/index.html
 ```

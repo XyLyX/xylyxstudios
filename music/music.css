@@ -36,3 +36,14 @@
 .m-pager a:hover{border-color:var(--cyan)}
 .m-pager-label{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
 @media(max-width:720px){.m-player-pending{aspect-ratio:auto;min-height:200px}}
+
+/* Approved lyrics, original language first; optional variants expand independently. */
+.m-lyrics{max-width:850px;margin:32px 0;padding:24px 0;border-top:1px solid var(--line)}
+.m-lyrics-version{padding:18px 20px;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.m-lyrics-version h3{margin:0 0 16px;font-size:16px;color:var(--muted)}
+.m-lyrics-version summary{cursor:pointer;font-weight:650;color:var(--text)}
+.m-lyrics-version summary:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+.m-lyrics-stanza{white-space:pre-wrap;overflow-wrap:anywhere;text-align:start;line-height:1.85;margin:0 0 20px}
+.m-lyrics-stanza:last-child{margin-bottom:0}
+details.m-lyrics-version[open] summary{margin-bottom:16px}
+@media(max-width:720px){.m-lyrics-version{padding:14px}}
