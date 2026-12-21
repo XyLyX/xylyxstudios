@@ -21,5 +21,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node tools/check-release-readiness.mjs --self-test
       - run: node tools/test-lyrics.mjs
       - run: node tools/build-music.mjs --check
