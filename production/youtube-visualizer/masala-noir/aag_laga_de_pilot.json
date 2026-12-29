@@ -1,0 +1,106 @@
+{
+  "title": "Aag Laga De",
+  "native_title": "आग लगा दे",
+  "collection": "MASALA NOIR  /  VOLUME I",
+  "track": "Global Edition  ·  Latino fusion",
+  "description": "A fiery invitation to own the dance floor.",
+  "music_highlights": "Female vocals · timbales · 124 BPM · mambo-funk",
+  "master_id": "9c6e2d1c-a294-4a6f-8162-de293694f50f",
+  "master_duration": 172.536,
+  "pilot_offset": 27.5,
+  "pilot_duration": 42,
+  "alignment_source": "Suno stored word timestamps for the exact clip ID embedded in Final MP3; final file is 1.744s shorter than reported Suno clip, so pilot timing remains subject to audible verification. No unverified full track render.",
+  "lyrics": [
+    {
+      "text": "हाय...",
+      "start": 7.892,
+      "end": 9.248
+    },
+    {
+      "text": "बच के रहना!",
+      "start": 11.216,
+      "end": 12.714
+    },
+    {
+      "text": "काली-काली रात है,",
+      "start": 28.31,
+      "end": 30.12
+    },
+    {
+      "text": "तीखी मेरी बात है।",
+      "start": 32.294,
+      "end": 33.821
+    },
+    {
+      "text": "आँखों में अंगार है,",
+      "start": 36.066,
+      "end": 37.666
+    },
+    {
+      "text": "दिल मेरा फ़रार है।",
+      "start": 39.946,
+      "end": 41.691
+    },
+    {
+      "text": "नज़रें मिलीं,",
+      "start": 43.77,
+      "end": 45.023
+    },
+    {
+      "text": "बिजली गिरी।",
+      "start": 45.74,
+      "end": 47.013
+    },
+    {
+      "text": "चिंगारी थी,",
+      "start": 47.684,
+      "end": 49.126
+    },
+    {
+      "text": "शोला बनी!",
+      "start": 49.587,
+      "end": 51
+    },
+    {
+      "text": "आग लगा दे, आग लगा दे!",
+      "start": 51.684,
+      "end": 55.096
+    },
+    {
+      "text": "सोई हुई रात जगा दे!",
+      "start": 55.451,
+      "end": 58.119
+    },
+    {
+      "text": "धक-धक, धक-धक, दिल ये बोले,",
+      "start": 59.396,
+      "end": 61.374
+    },
+    {
+      "text": "आज ज़माना संग में डोले!",
+      "start": 63.21,
+      "end": 65.774
+    },
+    {
+      "text": "आग लगा दे!",
+      "start": 67.186,
+      "end": 68.607
+    },
+    {
+      "text": "हाय, आग लगा दे!",
+      "start": 68.858,
+      "end": 73.279
+    }
+  ],
+  "palette": {
+    "base": "#100D13",
+    "warm": "#36101B",
+    "gold": "#F3BC66",
+    "ivory": "#FFF1D6",
+    "muted": "#D2B5A8",
+    "dim": "#A58A87",
+    "rule": "#673347",
+    "spectrum_hot": "#F36D4D",
+    "spectrum_cool": "#E34C80"
+  }
+}
