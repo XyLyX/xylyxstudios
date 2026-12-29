@@ -1,0 +1,330 @@
+[
+  {
+    "track": "Gharq",
+    "file": "01_Yaadnama_Gharq_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 176.405,
+    "video_duration": 176.416667,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=f1f895737d62d63c129b3096ad785f609ba3d2ffaf7152d0fc918c7bc4a23681",
+    "master_file_sha256": "d5c3e7cdba211c837353470dad6c8a46ff7670c43238d6085ddf2f5b1d5dea24",
+    "lyric_lines": 16,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 16.875,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 23.083,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 106.125,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 163.667,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.509,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Raabta",
+    "file": "02_Yaadnama_Raabta_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 176.4,
+    "video_duration": 176.416667,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=36ec823c0458b243e154f3929b609e3b8d85ca9bb72a3142222d6684408c8bf1",
+    "master_file_sha256": "861266e378c594f189d8444c4d1d5b5e06c5400388e1f13292e8f7f07d68d850",
+    "lyric_lines": 15,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 12.125,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 19.25,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 86.542,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 167.5,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.47,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Khalish",
+    "file": "03_Yaadnama_Khalish_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 179.2,
+    "video_duration": 179.208333,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=26bb264ef5a0f79c40cc4c3d2a94759563902a08a5e52b07ac2b5ee5d309b41e",
+    "master_file_sha256": "9cbe7af495f7f8ebea2d95936b8e883352a5abc7ecdee9dc8e59c4e52b4993c1",
+    "lyric_lines": 15,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 18.167,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 26.125,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 91.042,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 165.208,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.452,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Justuju",
+    "file": "04_Yaadnama_Justuju_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 174.805,
+    "video_duration": 174.791667,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=838d00302e18e729bb47a3fe4130f537ede59cb0b1e76117301d4eacc59efad7",
+    "master_file_sha256": "e4dec983d60d9cfe127d3a08fdd461b8b96f299d1eb28f8bee1ea832b42895a1",
+    "lyric_lines": 15,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 17.958,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 23.792,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 84.042,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 164.708,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.458,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Sukoon",
+    "file": "05_Yaadnama_Sukoon_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 181.205,
+    "video_duration": 181.208333,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=e4d0bd11dea4d12af05edfd54f5d806bfc3bdee935b3f5c40f2f61c31a538ffc",
+    "master_file_sha256": "ba991fb3537f2b6a31e7ec73e0cdba88da095214b56fa52d2bbb38b4a9913a07",
+    "lyric_lines": 14,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 18.292,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 25.292,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 98.208,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 181.0,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.553,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Aks",
+    "file": "06_Yaadnama_Aks_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 183.21,
+    "video_duration": 183.208333,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=e7b1da15da0725a7ee5afd6974b0142f7165592d22e6cd1827e7d643d960ed17",
+    "master_file_sha256": "024a600829d026136d1754f045f4f258b0b22f5110cffce7c0615c85a938cb83",
+    "lyric_lines": 14,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 14.625,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 24.375,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 109.375,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 182.083,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.531,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Rind",
+    "file": "07_Yaadnama_Rind_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 179.605,
+    "video_duration": 179.625,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=8a3f8a8a0ce5d0cac1fafa75ffc92a6ab54e30feab816826b0d65d2c37dfe79f",
+    "master_file_sha256": "487c0b15488dce891162e74166b724b0e56f480f79e566d1d8266ae8d0b3fec8",
+    "lyric_lines": 14,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 17.042,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 26.167,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 96.542,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 170.125,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.467,
+    "status": "technical QA passed; full listening review pending"
+  },
+  {
+    "track": "Alvida",
+    "file": "08_Yaadnama_Alvida_Visualizer_V3_1080p.mp4",
+    "duration_seconds": 181.61,
+    "video_duration": 181.625,
+    "resolution": "1920x1080",
+    "fps": 24,
+    "audio_packet_hash_exact": true,
+    "audio_sha256": "SHA256=5671881dced33296697d1164de6fe1bbe9d1b7b8bdbc5dfc815ce22d0a7de8b9",
+    "master_file_sha256": "5d4054e087abd62d41fd83f6ec9c1ac68eeb53cef51a39a616b63948a7ec68e2",
+    "lyric_lines": 15,
+    "marker_checks": [
+      {
+        "time": 1.0,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 15.25,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 24.542,
+        "expected_active": false,
+        "detected_marker": false
+      },
+      {
+        "time": 95.25,
+        "expected_active": true,
+        "detected_marker": true
+      },
+      {
+        "time": 180.667,
+        "expected_active": false,
+        "detected_marker": false
+      }
+    ],
+    "right_art_mean_absolute_pixel_error": 1.51,
+    "status": "technical QA passed; full listening review pending"
+  }
+]
