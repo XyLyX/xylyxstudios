@@ -1,5 +1,15 @@
 # XYLYX Studios — YouTube Song Visualizer Production Handover
 
+## Editable source recovery — 2026-12-30 (latest update)
+
+**Recovered and committed** the original V3 full-bleed renderer, batch rendering script, batch QA script, and the complete eight-song timestamp manifest under [production/youtube-visualizer/full-bleed](../../production/youtube-visualizer/full-bleed/README.md). Source recovery closes the previously reported editable-renderer and timestamp gap. It is the original code recovered from the workspace, not a simulated reconstruction.
+
+- All eight original archived masters matched their expected SHA-256 hashes. All **118 lyric cues** passed timing bounds, ordering, overlap and onset/end/gap-state validation.
+- New executable manifest validator and pinned Python dependencies committed; README documents exact source archives, fonts, pilot, batch render and QA commands.
+- A fresh 15-second Raabta smoke render passed: H.264 1920×1080, 24 fps, 15.000-second video and AAC audio; active marker present at 13.0 s of the master and absent during the 19.25 s vocal gap. This verifies renderer execution, not newly performed vocal alignment.
+- Earlier published V3 outputs remain untouched. Complete independent listening review remains pending; do not conflate the recovered Suno alignment and technical QA with a fresh listening sign-off.
+- No changes to Hummm, no YouTube edits, and no generation credits used in this recovery.
+
 ## Current status — 2026-12-30 (supersedes the original hold)
 
 **YAADNAMA Volume I V3: owner-approved for publication; all eight full-length uploads are public.** Verified in YouTube Studio on 30 Dec 2026. The older eight uploads were deleted by the owner; their old links and engagement do not transfer. This work is for YouTube only; Hummm website/source/deployment unchanged.
@@ -46,7 +56,7 @@ Title convention: `Song (native-script title) | Official Audio | Yaadnama Vol. I
 ### Recoverability and QA evidence
 - Saved files: [V3 technical QA JSON](https://chatgpt.com/library?file_id=libfile_3a0a7c32b7f08191ae118179076be522&account_id=personal), [V3 review sheet](https://chatgpt.com/library?file_id=libfile_5637498bfea8819184dbf6481c27041a&account_id=personal), and all eight individual V3 MP4s in XylyX Studios Library (named `01_Yaadnama_Gharq_Visualizer_V3_1080p.mp4` through `08_Yaadnama_Alvida_Visualizer_V3_1080p.mp4`).
 - Existing QA file reports 1920×1080/24 fps for all eight, exact audio packet hash match, matching sampled marker states, and right-side artwork mean absolute pixel errors of approximately 1.45–1.55. Each entry explicitly says **technical QA passed; full listening review pending**. These are recorded prior checks, not a newly performed complete listening review.
-- **Editable renderer and complete per-song timestamp manifests are not verified as recovered or committed.** Search of the repo and Library found the rendered films, technical QA, review sheet, thumbnails, and earlier release pack, but no separately identified editable renderer. Do not treat this checklist as executable source. Recover or rebuild the renderer and timing manifests before scaling to the next collection; keep the approved V3 files as visual reference.
+- **Editable renderer and complete per-song timestamp manifests have now been recovered and committed.** See the latest recovery section above; keep the approved V3 files as visual reference and use the source README to reproduce renders.
 - Preserve original historical handover below; its initial ON HOLD status and left-art/right-text layout have been superseded only for the published YAADNAMA V3 release.
 
 ---
