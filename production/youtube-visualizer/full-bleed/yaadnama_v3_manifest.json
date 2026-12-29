@@ -1,0 +1,808 @@
+{
+  "Gharq": {
+    "title": "Gharq",
+    "native_title": "ग़र्क़",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 01 of 08  ·  Urdu ghazal",
+    "description": "Hope has faded, but the memories refuse to leave.",
+    "music_highlights": "Soft male vocals · tabla · flute · sarod",
+    "master_id": "73f7caf8-b16c-48d8-a67e-b10a0027e123",
+    "master_duration": 176.405,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "तेरा इंतज़ार अब नहीं रहा,",
+        "start": 16.352,
+        "end": 22.147
+      },
+      {
+        "text": "दिल भी बेक़रार अब नहीं रहा।",
+        "start": 23.971,
+        "end": 29.692
+      },
+      {
+        "text": "तेरी याद में ग़र्क़ हूँ मगर,",
+        "start": 46.031,
+        "end": 51.694
+      },
+      {
+        "text": "ख़ुद पे इख़्तियार अब नहीं रहा।",
+        "start": 53.257,
+        "end": 59.068
+      },
+      {
+        "text": "तेरे लौटने की आस थी कभी,",
+        "start": 61.13,
+        "end": 66.628
+      },
+      {
+        "text": "वो भी ऐतबार अब नहीं रहा।",
+        "start": 68.278,
+        "end": 73.883
+      },
+      {
+        "text": "तेरा इंतज़ार अब नहीं रहा,",
+        "start": 75.927,
+        "end": 81.345
+      },
+      {
+        "text": "दिल भी बेक़रार अब नहीं रहा।",
+        "start": 83.25,
+        "end": 88.863
+      },
+      {
+        "text": "तेरे बाद भी बहार तो आई,",
+        "start": 105.611,
+        "end": 111.427
+      },
+      {
+        "text": "दिल को वो क़रार अब नहीं रहा।",
+        "start": 112.942,
+        "end": 118.369
+      },
+      {
+        "text": "तेरा ज़िक्र हो तो मुस्कुरा दूँ,",
+        "start": 120.431,
+        "end": 126.306
+      },
+      {
+        "text": "आँखों में ग़ुबार अब नहीं रहा।",
+        "start": 127.7,
+        "end": 133.177
+      },
+      {
+        "text": "तुझसे कोई गिला नहीं मगर,",
+        "start": 135.049,
+        "end": 140.527
+      },
+      {
+        "text": "ख़ुद से भी वो प्यार अब नहीं रहा।",
+        "start": 142.214,
+        "end": 147.98
+      },
+      {
+        "text": "तेरा इंतज़ार अब नहीं रहा...",
+        "start": 149.943,
+        "end": 155.505
+      },
+      {
+        "text": "अब नहीं रहा...",
+        "start": 160.655,
+        "end": 163.127
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Gharq — Yaadnama_ Acoustic Ghazal.mp4",
+    "archive_source_sha256": "d5c3e7cdba211c837353470dad6c8a46ff7670c43238d6085ddf2f5b1d5dea24",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/01_Yaadnama_Gharq_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  },
+  "Raabta": {
+    "title": "Raabta",
+    "native_title": "राब्ता",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 02 of 08  ·  Urdu ghazal",
+    "description": "A bond that survives silence, distance and separation.",
+    "music_highlights": "Soft male vocals · tabla · flute · acoustic guitar",
+    "master_id": "91581eef-4c73-407b-ba28-b006b057dc92",
+    "master_duration": 176.4,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "न कोई ख़त, न कोई पैग़ाम है,",
+        "start": 11.614,
+        "end": 18.899
+      },
+      {
+        "text": "फिर भी लब पर तेरा ही नाम है।",
+        "start": 19.581,
+        "end": 26.007
+      },
+      {
+        "text": "फ़ासले बढ़ गए तो क्या हुआ,",
+        "start": 33.772,
+        "end": 40.069
+      },
+      {
+        "text": "दिल में अब भी तेरा मक़ाम है।",
+        "start": 41.748,
+        "end": 48.231
+      },
+      {
+        "text": "जिस गली से गुज़रते थे कभी,",
+        "start": 63.359,
+        "end": 68.727
+      },
+      {
+        "text": "आज भी वहीं ठहरी शाम है।",
+        "start": 70.77,
+        "end": 77.815
+      },
+      {
+        "text": "न कोई ख़त, न कोई पैग़ाम है,",
+        "start": 78.111,
+        "end": 85.345
+      },
+      {
+        "text": "फिर भी लब पर तेरा ही नाम है।",
+        "start": 86.006,
+        "end": 92.908
+      },
+      {
+        "text": "तुझसे मिलने की आरज़ू भी नहीं,",
+        "start": 115.29,
+        "end": 121.94
+      },
+      {
+        "text": "फिर ये कैसा अधूरा कलाम है।",
+        "start": 122.959,
+        "end": 129.923
+      },
+      {
+        "text": "टूटकर भी जो टूटता ही नहीं,",
+        "start": 137.526,
+        "end": 143.743
+      },
+      {
+        "text": "उस ताल्लुक़ का राब्ता नाम है।",
+        "start": 144.9,
+        "end": 152.052
+      },
+      {
+        "text": "न कोई ख़त...",
+        "start": 152.322,
+        "end": 154.168
+      },
+      {
+        "text": "न कोई पैग़ाम...",
+        "start": 155.769,
+        "end": 157.989
+      },
+      {
+        "text": "फिर भी लब पर तेरा ही नाम है।",
+        "start": 160.4,
+        "end": 166.998
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Raabta — Yaadnama.mp4",
+    "archive_source_sha256": "861266e378c594f189d8444c4d1d5b5e06c5400388e1f13292e8f7f07d68d850",
+    "artwork_source": "Approved prototype(3).mp4, crop (73,166,971,671)"
+  },
+  "Khalish": {
+    "title": "Khalish",
+    "native_title": "ख़लिश",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 03 of 08  ·  Urdu ghazal",
+    "description": "Unspoken words and the absence that time cannot heal.",
+    "music_highlights": "Restrained vocals · flute · tabla · tanbur",
+    "master_id": "f2d26657-c26c-4c38-b034-9a730d512894",
+    "master_duration": 179.2,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "एक ख़लिश सी दिल में रह गई,",
+        "start": 17.649,
+        "end": 23.675
+      },
+      {
+        "text": "बात जो थी, अनकही रह गई।",
+        "start": 28.521,
+        "end": 35.621
+      },
+      {
+        "text": "तुमने पूछा भी नहीं जाते हुए,",
+        "start": 43.76,
+        "end": 49.632
+      },
+      {
+        "text": "और मेरी आँख देखती रह गई।",
+        "start": 51.781,
+        "end": 57.421
+      },
+      {
+        "text": "वक़्त ने हर ज़ख़्म भर तो दिया,",
+        "start": 66.032,
+        "end": 72.136
+      },
+      {
+        "text": "एक तेरी कमी रह गई।",
+        "start": 74.528,
+        "end": 79.437
+      },
+      {
+        "text": "एक ख़लिश सी दिल में रह गई,",
+        "start": 81.357,
+        "end": 87.986
+      },
+      {
+        "text": "बात जो थी, अनकही रह गई।",
+        "start": 90.517,
+        "end": 96.238
+      },
+      {
+        "text": "तेरे जाने का ग़म नहीं अब,",
+        "start": 113.524,
+        "end": 119.597
+      },
+      {
+        "text": "बस मुलाक़ात आख़िरी रह गई।",
+        "start": 120.977,
+        "end": 126.052
+      },
+      {
+        "text": "हमने ख़ामोशी को अलविदा कहा,",
+        "start": 131.727,
+        "end": 138.065
+      },
+      {
+        "text": "दिल में फिर भी बेबसी रह गई।",
+        "start": 139.893,
+        "end": 145.573
+      },
+      {
+        "text": "एक ख़लिश...",
+        "start": 148.777,
+        "end": 150.338
+      },
+      {
+        "text": "एक कमी...",
+        "start": 152.461,
+        "end": 154.536
+      },
+      {
+        "text": "बात जो थी, अनकही रह गई।",
+        "start": 156.443,
+        "end": 164.67
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Khalish — Yaadnama.mp4",
+    "archive_source_sha256": "9cbe7af495f7f8ebea2d95936b8e883352a5abc7ecdee9dc8e59c4e52b4993c1",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/03_Yaadnama_Khalish_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  },
+  "Justuju": {
+    "title": "Justuju",
+    "native_title": "जुस्तजू",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 04 of 08  ·  Urdu ghazal",
+    "description": "A lifelong search that leads back to the self.",
+    "music_highlights": "Intimate vocals · sarod · tabla · tanpura",
+    "master_id": "d0bb426c-e4b7-4450-8d2a-5892f6875af9",
+    "master_duration": 174.805,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "उम्र भर किसकी जुस्तजू रही,",
+        "start": 17.438,
+        "end": 23.127
+      },
+      {
+        "text": "ख़ुद से मिलने की आरज़ू रही।",
+        "start": 24.447,
+        "end": 30.58
+      },
+      {
+        "text": "शहर सोता रहा सुकून से,",
+        "start": 43.312,
+        "end": 49.096
+      },
+      {
+        "text": "रात भर ख़ुद से गुफ़्तगू रही।",
+        "start": 50.137,
+        "end": 55.937
+      },
+      {
+        "text": "आईने से नज़र मिलाई तो,",
+        "start": 62.534,
+        "end": 68.411
+      },
+      {
+        "text": "मेरी तन्हाई रू-ब-रू रही।",
+        "start": 69.611,
+        "end": 75.15
+      },
+      {
+        "text": "उम्र भर किसकी जुस्तजू रही,",
+        "start": 76.396,
+        "end": 82.143
+      },
+      {
+        "text": "ख़ुद से मिलने की आरज़ू रही।",
+        "start": 83.51,
+        "end": 90.17
+      },
+      {
+        "text": "हार कर भी न ख़ुद को हारने दिया,",
+        "start": 115.599,
+        "end": 121.993
+      },
+      {
+        "text": "मेरे ख़्वाबों की आबरू रही।",
+        "start": 122.64,
+        "end": 128.227
+      },
+      {
+        "text": "मंज़िलों का पता नहीं था मगर,",
+        "start": 134.901,
+        "end": 141.057
+      },
+      {
+        "text": "राह चलने की आरज़ू रही।",
+        "start": 141.82,
+        "end": 147.385
+      },
+      {
+        "text": "उम्र भर किसकी जुस्तजू रही...",
+        "start": 148.718,
+        "end": 154.627
+      },
+      {
+        "text": "ख़ुद से मिलने की...",
+        "start": 155.812,
+        "end": 158.64
+      },
+      {
+        "text": "आरज़ू रही।",
+        "start": 161.246,
+        "end": 164.183
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Justuju — Yaadnama.mp4",
+    "archive_source_sha256": "e4dec983d60d9cfe127d3a08fdd461b8b96f299d1eb28f8bee1ea832b42895a1",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/04_Yaadnama_Justuju_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  },
+  "Sukoon": {
+    "title": "Sukoon",
+    "native_title": "सुकून",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 05 of 08  ·  Urdu ghazal",
+    "description": "Finding peace within after letting go of old grievances.",
+    "music_highlights": "Breathy female vocals · flute · gentle melodic phrasing",
+    "master_id": "00853bbc-82a7-42e2-a783-816f302a121e",
+    "master_duration": 181.205,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "दिल को थोड़ा सुकून मिला है,",
+        "start": 17.784,
+        "end": 24.517
+      },
+      {
+        "text": "आज अपना वजूद मिला है।",
+        "start": 26.028,
+        "end": 33.734
+      },
+      {
+        "text": "छोड़ दीं सारी शिकायतें मैंने,",
+        "start": 53.421,
+        "end": 60.307
+      },
+      {
+        "text": "ख़ामोशी में जवाब मिला है।",
+        "start": 61.588,
+        "end": 68.558
+      },
+      {
+        "text": "जिसको ढूँढा था सारी दुनिया में,",
+        "start": 73.623,
+        "end": 80.929
+      },
+      {
+        "text": "अपने अंदर वो नूर मिला है।",
+        "start": 81.725,
+        "end": 88.778
+      },
+      {
+        "text": "दिल को थोड़ा सुकून मिला है,",
+        "start": 89.794,
+        "end": 96.374
+      },
+      {
+        "text": "आज अपना वजूद मिला है।",
+        "start": 97.686,
+        "end": 105.327
+      },
+      {
+        "text": "अब न कल की फ़िक्र है दिल को,",
+        "start": 131.414,
+        "end": 137.768
+      },
+      {
+        "text": "आज जीने का वक़्त मिला है।",
+        "start": 139.451,
+        "end": 146.117
+      },
+      {
+        "text": "रात ढलने लगी है धीरे से,",
+        "start": 149.399,
+        "end": 156
+      },
+      {
+        "text": "फिर से जीने का ख़्वाब मिला है।",
+        "start": 157.555,
+        "end": 164.063
+      },
+      {
+        "text": "दिल को थोड़ा सुकून मिला है...",
+        "start": 165.55,
+        "end": 172.207
+      },
+      {
+        "text": "थोड़ा सुकून मिला है।",
+        "start": 174.169,
+        "end": 180.489
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Sukoon — Yaadnama.mp4",
+    "archive_source_sha256": "ba991fb3537f2b6a31e7ec73e0cdba88da095214b56fa52d2bbb38b4a9913a07",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/05_Yaadnama_Sukoon_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  },
+  "Aks": {
+    "title": "Aks",
+    "native_title": "अक्स",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 06 of 08  ·  Urdu ghazal",
+    "description": "A reflection of someone who remains after they are gone.",
+    "music_highlights": "Female vocals · flute · tabla · melismatic phrasing",
+    "master_id": "8eadfebf-08d3-4213-a557-cafac68a757b",
+    "master_duration": 183.21,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "आईने में तेरा अक्स रह गया,",
+        "start": 14.086,
+        "end": 22.588
+      },
+      {
+        "text": "मेरी आँखों में एक शख़्स रह गया।",
+        "start": 26.151,
+        "end": 33.879
+      },
+      {
+        "text": "तेरी आहट तो कब की खो गई,",
+        "start": 37.918,
+        "end": 44.647
+      },
+      {
+        "text": "मेरे कमरे में तेरा एहसास रह गया।",
+        "start": 46.613,
+        "end": 55.729
+      },
+      {
+        "text": "सारे ख़त मैंने जला तो दिए,",
+        "start": 78.791,
+        "end": 84.405
+      },
+      {
+        "text": "एक लफ़्ज़ दिल के पास रह गया।",
+        "start": 85.733,
+        "end": 93.003
+      },
+      {
+        "text": "आईने में तेरा अक्स रह गया,",
+        "start": 96.949,
+        "end": 105.082
+      },
+      {
+        "text": "मेरी आँखों में एक शख़्स रह गया।",
+        "start": 108.871,
+        "end": 116.888
+      },
+      {
+        "text": "वक़्त के साथ बदल गई हूँ मैं,",
+        "start": 135.763,
+        "end": 142.303
+      },
+      {
+        "text": "दिल मगर तेरे आस-पास रह गया।",
+        "start": 143.557,
+        "end": 153.037
+      },
+      {
+        "text": "तुझको खोने का अब मलाल नहीं,",
+        "start": 154.111,
+        "end": 159.983
+      },
+      {
+        "text": "एक अधूरा सा ख़्वाब रह गया।",
+        "start": 161.408,
+        "end": 167.739
+      },
+      {
+        "text": "आईने में...",
+        "start": 171.665,
+        "end": 175.733
+      },
+      {
+        "text": "तेरा अक्स रह गया।",
+        "start": 175.763,
+        "end": 181.564
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Aks — Yaadnama.mp4",
+    "archive_source_sha256": "024a600829d026136d1754f045f4f258b0b22f5110cffce7c0615c85a938cb83",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/06_Yaadnama_Aks_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  },
+  "Rind": {
+    "title": "Rind",
+    "native_title": "रिंद",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 07 of 08  ·  Urdu ghazal",
+    "description": "Learning to embrace sorrow and live on one's own terms.",
+    "music_highlights": "Mature male vocals · flute · tabla · sarod",
+    "master_id": "34930ee9-3472-48c0-b8cb-fb2b85735945",
+    "master_duration": 179.605,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "हमने जीने का हुनर सीख लिया,",
+        "start": 16.517,
+        "end": 24.068
+      },
+      {
+        "text": "ग़म को हँसकर गले लगा लिया।",
+        "start": 28.191,
+        "end": 37.084
+      },
+      {
+        "text": "लोग हिसाबों में उलझे रहे,",
+        "start": 42.683,
+        "end": 48.912
+      },
+      {
+        "text": "हमने लम्हों को ही कमा लिया।",
+        "start": 51.541,
+        "end": 57.625
+      },
+      {
+        "text": "ज़ाहिदों ने हमें समझाया बहुत,",
+        "start": 72.193,
+        "end": 78.163
+      },
+      {
+        "text": "हमने दिल का कहा मान लिया।",
+        "start": 79.61,
+        "end": 85.326
+      },
+      {
+        "text": "हमने जीने का हुनर सीख लिया,",
+        "start": 87.042,
+        "end": 94.449
+      },
+      {
+        "text": "ग़म को हँसकर गले लगा लिया।",
+        "start": 96.003,
+        "end": 104.827
+      },
+      {
+        "text": "मयकदे में मिला सुकून ऐसा,",
+        "start": 121.061,
+        "end": 127.982
+      },
+      {
+        "text": "अपना हर वहम वहीं छोड़ दिया।",
+        "start": 132.974,
+        "end": 140.405
+      },
+      {
+        "text": "रिंद कहते हैं लोग अब हमको,",
+        "start": 143.468,
+        "end": 150.374
+      },
+      {
+        "text": "हमने ये नाम भी अपना लिया।",
+        "start": 152.561,
+        "end": 158.398
+      },
+      {
+        "text": "हमने जीने का हुनर...",
+        "start": 159.77,
+        "end": 164.48
+      },
+      {
+        "text": "सीख लिया।",
+        "start": 166.874,
+        "end": 169.598
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Rind — Yaadnama.mp4",
+    "archive_source_sha256": "487c0b15488dce891162e74166b724b0e56f480f79e566d1d8266ae8d0b3fec8",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/07_Yaadnama_Rind_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  },
+  "Alvida": {
+    "title": "Alvida",
+    "native_title": "अलविदा",
+    "collection": "YAADNAMA  /  VOLUME I",
+    "track": "Track 08 of 08  ·  Urdu ghazal",
+    "description": "A farewell without resentment, wishing love a brighter life.",
+    "music_highlights": "Soft male vocals · flute · tabla · sarod",
+    "master_id": "223cb3cf-9819-4a7a-8f80-8f1e88a497a8",
+    "master_duration": 181.61,
+    "alignment_source": "Suno stored word alignment; all tokens succeeded, line text matches final lyric sheet; archive source identity verified against saved SHA256; selected/liked clip duration matches to <0.36s",
+    "lyrics": [
+      {
+        "text": "अब कोई तुमसे गिला नहीं,",
+        "start": 14.74,
+        "end": 22.787
+      },
+      {
+        "text": "फिर भी तुम्हें दिल से भुलाया नहीं।",
+        "start": 26.296,
+        "end": 33.884
+      },
+      {
+        "text": "साथ जितना भी था, हसीं था बहुत,",
+        "start": 38.098,
+        "end": 45.925
+      },
+      {
+        "text": "उसकी यादों को मिटाया नहीं।",
+        "start": 49.063,
+        "end": 56.61
+      },
+      {
+        "text": "राहें अपनी जुदा हुईं तो क्या,",
+        "start": 66.54,
+        "end": 72.321
+      },
+      {
+        "text": "तेरे हिस्से का प्यार घटाया नहीं।",
+        "start": 74.585,
+        "end": 82.17
+      },
+      {
+        "text": "अब कोई तुमसे गिला नहीं,",
+        "start": 83.298,
+        "end": 90.893
+      },
+      {
+        "text": "फिर भी तुम्हें दिल से भुलाया नहीं।",
+        "start": 94.723,
+        "end": 102.342
+      },
+      {
+        "text": "तेरी दुनिया में रौशनी रहे,",
+        "start": 129.47,
+        "end": 137.487
+      },
+      {
+        "text": "इससे बढ़कर कुछ और चाहा नहीं।",
+        "start": 140.57,
+        "end": 147.364
+      },
+      {
+        "text": "अलविदा कह दिया है आज मगर,",
+        "start": 151.442,
+        "end": 159.06
+      },
+      {
+        "text": "तेरे जाने का जश्न मनाया नहीं।",
+        "start": 162.922,
+        "end": 170.521
+      },
+      {
+        "text": "ख़ुश रहो...",
+        "start": 172.06,
+        "end": 173.455
+      },
+      {
+        "text": "जहाँ भी रहो...",
+        "start": 174.756,
+        "end": 176.315
+      },
+      {
+        "text": "अलविदा...",
+        "start": 178,
+        "end": 180.141
+      }
+    ],
+    "palette": {
+      "base": "#18130f",
+      "warm": "#302319",
+      "gold": "#d2a879",
+      "ivory": "#f3e8d7",
+      "muted": "#bfb0a0",
+      "dim": "#9c8e80",
+      "rule": "#514034"
+    },
+    "pilot_offset": 0,
+    "pilot_duration": 42,
+    "archive_source_file": "Alvida — Yaadnama.mp4",
+    "archive_source_sha256": "5d4054e087abd62d41fd83f6ec9c1ac68eeb53cef51a39a616b63948a7ec68e2",
+    "artwork_source": "YAADNAMA_Volume_I_YouTube_Release_Pack.zip, Videos/08_Yaadnama_Alvida_Official_Audio_1080p.mp4, at 5 seconds, right-side artwork crop"
+  }
+}
