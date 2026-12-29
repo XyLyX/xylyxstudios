@@ -19,9 +19,11 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('manifest',type=Path);p.add_argument('master',type=Path);p.add_argument('backdrop',type=Path);p.add_argument('output',type=Path)
     p.add_argument('--offset',type=float,default=9);p.add_argument('--duration',type=float,default=42)
+    p.add_argument('--full',action='store_true');p.add_argument('--threads',type=int,default=2)
     p.add_argument('--preview',type=Path);p.add_argument('--preview-only',action='store_true')
     p.add_argument('--font-root',type=Path,default=Path('/usr/share/fonts/truetype'))
     a=p.parse_args();m=json.loads(a.manifest.read_text());lines=m['lyrics'];last=0
+    if a.full:a.offset=0;a.duration=m['master_duration']
     for l in lines:
         assert last<=l['start']<l['end']<=m['master_duration'];last=l['end']
     f=a.font_root;sans=lambda n:font(f/'artifacts/montserrat/Montserrat_400Regular.ttf',n)
@@ -95,7 +97,7 @@ def main():
         return im
     if a.preview:frame(min(13,a.duration-.1)).save(a.preview)
     if a.preview_only:return
-    cmd=['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-ss',str(a.offset),'-i',str(a.master),'-t',str(a.duration),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','18','-threads','4','-pix_fmt','yuv420p','-c:a','aac','-b:a','256k','-movflags','+faststart',str(a.output)]
+    cmd=['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-ss',str(a.offset),'-i',str(a.master),'-t',str(a.duration),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','18','-threads',str(a.threads),'-pix_fmt','yuv420p',*(['-c:a','copy'] if a.full else ['-c:a','aac','-b:a','256k']),'-movflags','+faststart',str(a.output)]
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
         for i in range(math.ceil(a.duration*FPS)):proc.stdin.write(frame(i/FPS).tobytes())
         proc.stdin.close()
