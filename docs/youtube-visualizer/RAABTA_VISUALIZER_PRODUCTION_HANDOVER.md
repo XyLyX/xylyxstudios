@@ -1,5 +1,9 @@
 # XYLYX Studios — YouTube Song Visualizer Production Handover
 
+## Production freeze — 2026-12-30 (current operating mode)
+
+Owner approved transition to audience growth and the catalogue organization has been completed. The existing design and published video IDs are frozen. See [Production Freeze and Audience Growth Handover](PRODUCTION_FREEZE_AND_AUDIENCE_GROWTH_HANDOVER.md) for the final verified catalogue (102 public Music videos, 21 Originals, eight YAADNAMA tracks, 12 playlists), 102-thumbnail visual review and open independent auditory QA limitation. Existing technical validation is not a full listening review; only reopen production for a verified defect or owner-approved new release.
+
 ## Editable source recovery — 2026-12-30 (latest update)
 
 **Recovered and committed** the original V3 full-bleed renderer, batch rendering script, batch QA script, and the complete eight-song timestamp manifest under [production/youtube-visualizer/full-bleed](../../production/youtube-visualizer/full-bleed/README.md). Source recovery closes the previously reported editable-renderer and timestamp gap. It is the original code recovered from the workspace, not a simulated reconstruction.
