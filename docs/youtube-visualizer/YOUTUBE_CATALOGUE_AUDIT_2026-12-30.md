@@ -1,6 +1,23 @@
 # XYLYX Studios — YouTube catalogue audit
 Date: 2026-12-30 (Dubai)
 
+## Final closure update — 2026-12-30
+
+**This section supersedes the earlier snapshot below.** Preserve the original findings as an audit trail, not an active task list.
+
+- Final live catalogue: 102 public Music-category videos (84 standard videos and 18 Shorts), 12 playlists, one Ishq After Dark playlist.
+- Originals expanded from 8 to 21, including all 13 formerly unassigned full-length releases listed in the historical audit below. The last four were completed in YouTube Studio and all 21 were verified in Studio and the connector. No standard video is now unassigned.
+- Peat by Pollution was corrected from People & Blogs to Music.
+- All 102 thumbnail images loaded and were visually reviewed on the public channel; no obvious cover defect requiring redesign was found. The approved collection-specific visual identity is frozen.
+- YAADNAMA remains eight tracks; eight exact source-master hashes and 118 lyric cue intervals passed structural validation. Independent full-song auditory synchronization remains unverified, explicitly documented as an open QA exception.
+- User approved shifting to audience growth. No additional deletion, reupload, paid generation, or modification to Hummm.
+
+The authoritative closure, visual identity policy, QA exception and operating priorities are in [Production Freeze and Audience Growth Handover](PRODUCTION_FREEZE_AND_AUDIENCE_GROWTH_HANDOVER.md), commit `3c70816dc913f05b4e185c27fa4559c1042986b6`. The [canonical visualizer handover](RAABTA_VISUALIZER_PRODUCTION_HANDOVER.md) is cross-linked at commit `27f5aaa183d56fcfac6ddb5012221e031ad3389b`.
+
+---
+
+## Historical audit snapshot (before final corrections)
+
 ## Scope and evidence
 Connected YouTube catalogue data returned through Windsor.ai (last-30-day query), deduplicated by video ID. This is a snapshot of returned records, not a guarantee that every historical channel upload is represented. Thumbnail URL presence is not visual confirmation of custom artwork. Shorts were classified by the #Shorts title marker.
 
