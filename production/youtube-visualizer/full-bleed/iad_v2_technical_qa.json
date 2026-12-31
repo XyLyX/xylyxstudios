@@ -1,0 +1,1175 @@
+{
+  "date": "2026-12-31",
+  "channel_id": "UCDiiRrcuz9jwY6RYEgpo72Q",
+  "source_renderer_blob": "2a3afd6341886263ad0091cccfadbc9a9b6016ea",
+  "source_archives": [
+    "AD-V2.zip",
+    "IAD_Artwork_Metadata.zip",
+    "IAD_Audio_Masters.zip"
+  ],
+  "total_lyric_lines": 90,
+  "total_marker_checks": 194,
+  "manual_audio_review": "Not completed: audio input unavailable in review tool. Private drafts only.",
+  "tracks": [
+    {
+      "track": "Lams",
+      "file": "Lams_Ishq_After_Dark_V2_1080p.mp4",
+      "duration_seconds": 168.4,
+      "video_duration": 168.416667,
+      "resolution": "1920x1080",
+      "fps": 24,
+      "audio_packet_hash_exact": true,
+      "audio_sha256": "SHA256=690202241447fcb3faa99fea42afaf30d5480d6b8cf530b968f6c0c75a29a04e",
+      "master_file_sha256": "5c48bf6ef00d4c7298ac5740b126c120c68ab5cd8bf8844e6188f1bc0ef280c4",
+      "mp4_sha256": "48147677ea32d967081e2ae793be047b326e41e35af62bc824f3fc3d14c8502a",
+      "lyric_lines": 24,
+      "aligned_intervals": 24,
+      "marker_checks": [
+        {
+          "seconds": 0.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 8.375,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 12.1667,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 16.0,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 24.3333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 33.3333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 35.3333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 37.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 39.2917,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 41.5833,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 43.625,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 45.3333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 47.375,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 49.4583,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 51.4583,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 53.375,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 55.4167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 57.0,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 59.5833,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 62.5417,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 65.0417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 67.6667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 87.0,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 106.375,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 108.2917,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 110.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 112.4167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 114.3333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 116.3333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 118.3333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 120.0833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 121.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 123.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 125.7917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 127.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 129.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 131.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 134.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 137.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 139.875,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 142.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 145.0833,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 148.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 152.625,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 160.875,
+          "expected_active": false,
+          "observed_active": false
+        }
+      ],
+      "right_art_mean_absolute_error": 1.323,
+      "status": "Technical QA PASS; Suno alignment verified mechanically, independent full listening review pending",
+      "youtube_video_id": "5XFAw7xE_0Q",
+      "youtube_visibility": "private draft",
+      "upload_verified": true,
+      "thumbnail_verified": true,
+      "playlist_selection": [
+        "PLGW17hF2EooI",
+        "PLCWoIbKe7K0E"
+      ],
+      "songwriter": "Navvyn",
+      "palette": {
+        "gold": "#B87333",
+        "background": "#160D08",
+        "active": "#F4C49A",
+        "ivory": "#F8F1E9",
+        "muted": "#C7BFC4",
+        "dim": "#928B92",
+        "rule": "#B87333"
+      },
+      "independent_listening_review": "PENDING",
+      "youtube_initial_checks": "processing at last inspection"
+    },
+    {
+      "track": "Kashish",
+      "file": "Kashish_Ishq_After_Dark_V2_1080p.mp4",
+      "duration_seconds": 174.805,
+      "video_duration": 174.791667,
+      "resolution": "1920x1080",
+      "fps": 24,
+      "audio_packet_hash_exact": true,
+      "audio_sha256": "SHA256=3dfd7dffb6a4930d578de71e9c00ea13ffa5dfa8be6682cb9a18d5f9db7e0445",
+      "master_file_sha256": "b97329a83223bf5c972b63287a8bfe35f58a24ae13435984fe8d7fc03d1794ee",
+      "mp4_sha256": "ebb28d71dc227a5103d25a2fa1bb503746056edc6fdbe5e7f46d35d300a725e5",
+      "lyric_lines": 25,
+      "aligned_intervals": 26,
+      "marker_checks": [
+        {
+          "seconds": 0.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 12.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 17.9167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 23.75,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 28.7083,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 33.6667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 35.625,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 37.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 39.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 41.625,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 43.1667,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 45.375,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 48.5833,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 50.5417,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 52.5417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 55.25,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 58.5417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 60.4583,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 62.4583,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 64.4583,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 66.75,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 68.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 71.125,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 91.125,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 110.4583,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 112.4583,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 114.4167,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 116.4167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 118.4167,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 120.2917,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 122.3333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 124.7917,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 126.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 128.3333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 130.1667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 131.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 135.5,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 139.25,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 142.125,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 144.0417,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 146.0417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 148.0833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 150.375,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 152.375,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 153.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 155.4167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 157.1667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 157.9167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 158.5417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 159.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 161.25,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 168.3333,
+          "expected_active": false,
+          "observed_active": false
+        }
+      ],
+      "right_art_mean_absolute_error": 1.438,
+      "status": "Technical QA PASS; Suno alignment verified mechanically, independent full listening review pending",
+      "youtube_video_id": "v2TjJ6BlAgw",
+      "youtube_visibility": "private draft",
+      "upload_verified": true,
+      "thumbnail_verified": true,
+      "playlist_selection": [
+        "PLGW17hF2EooI",
+        "PLCWoIbKe7K0E"
+      ],
+      "songwriter": "Navvyn",
+      "palette": {
+        "gold": "#76243E",
+        "background": "#19090F",
+        "active": "#F4A9BF",
+        "ivory": "#F8F1E9",
+        "muted": "#C7BFC4",
+        "dim": "#928B92",
+        "rule": "#76243E"
+      },
+      "independent_listening_review": "PENDING",
+      "youtube_initial_checks": "processing at last inspection"
+    },
+    {
+      "track": "Tishnagi",
+      "file": "Tishnagi_Ishq_After_Dark_V2_1080p.mp4",
+      "duration_seconds": 127.21,
+      "video_duration": 127.208333,
+      "resolution": "1920x1080",
+      "fps": 24,
+      "audio_packet_hash_exact": true,
+      "audio_sha256": "SHA256=9c6ccc74bb24316301a1916552304e090af4d9d6771d8193c35e2fc2fce51ec9",
+      "master_file_sha256": "a408a8efe187ec390ef60355ea4deab773983670bdf4ec42c46b3e4438ee1fbc",
+      "mp4_sha256": "be53531b9f72c7d5ae8a58e5d2532c3628c3c964fd762cab8a9c707ce22ed1c6",
+      "lyric_lines": 15,
+      "aligned_intervals": 16,
+      "marker_checks": [
+        {
+          "seconds": 0.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 15.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 17.7917,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 19.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 21.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 23.5417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 24.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 27.125,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 37.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 46.9167,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 48.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 50.9583,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 52.9167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 55.1667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 57.125,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 58.6667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 60.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 62.7917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 64.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 66.625,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 68.5833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 70.5833,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 72.5417,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 74.4583,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 76.25,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 78.2083,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 82.125,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 86.0,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 89.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 93.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 109.4167,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 125.1667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 126.625,
+          "expected_active": false,
+          "observed_active": false
+        }
+      ],
+      "right_art_mean_absolute_error": 1.431,
+      "status": "Technical QA PASS; Suno alignment verified mechanically, independent full listening review pending",
+      "youtube_video_id": "LmfUW0sCU90",
+      "youtube_visibility": "private draft",
+      "upload_verified": true,
+      "thumbnail_verified": true,
+      "playlist_selection": [
+        "PLGW17hF2EooI",
+        "PLCWoIbKe7K0E"
+      ],
+      "songwriter": "Navvyn",
+      "palette": {
+        "gold": "#743BC2",
+        "background": "#130B20",
+        "active": "#D8B5FF",
+        "ivory": "#F8F1E9",
+        "muted": "#C7BFC4",
+        "dim": "#928B92",
+        "rule": "#743BC2"
+      },
+      "independent_listening_review": "PENDING",
+      "youtube_initial_checks": "processing at last inspection"
+    },
+    {
+      "track": "Gumshuda",
+      "file": "Gumshuda_Ishq_After_Dark_V2_1080p.mp4",
+      "duration_seconds": 154.816,
+      "video_duration": 154.833333,
+      "resolution": "1920x1080",
+      "fps": 24,
+      "audio_packet_hash_exact": true,
+      "audio_sha256": "SHA256=195ee70861f296db4b9abbfbeacccd3976ac7a0351a53fabae50fd53344fcc76",
+      "master_file_sha256": "0fbeff9d01e70236b03d3ebc4ad40d1de343daaf24b47f8a7df739d946f9cc25",
+      "mp4_sha256": "d056a454e48cd9420d19c3eee422470c0b15d7b0506cdf981fbdc28758c8dbe3",
+      "lyric_lines": 13,
+      "aligned_intervals": 14,
+      "marker_checks": [
+        {
+          "seconds": 0.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 29.3333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 31.2083,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 33.25,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 35.25,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 37.25,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 39.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 41.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 42.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 45.125,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 47.0833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 49.0417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 51.0833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 53.0,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 54.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 56.7917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 74.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 93.625,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 98.7083,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 102.5,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 104.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 106.2917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 108.2083,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 109.9167,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 111.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 114.0417,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 121.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 129.5,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 142.4583,
+          "expected_active": false,
+          "observed_active": false
+        }
+      ],
+      "right_art_mean_absolute_error": 1.271,
+      "status": "Technical QA PASS; Suno alignment verified mechanically, independent full listening review pending",
+      "youtube_video_id": "YZPnYYnvGuQ",
+      "youtube_visibility": "private draft",
+      "upload_verified": true,
+      "thumbnail_verified": true,
+      "playlist_selection": [
+        "PLGW17hF2EooI",
+        "PLCWoIbKe7K0E"
+      ],
+      "songwriter": "Navvyn",
+      "palette": {
+        "gold": "#147D85",
+        "background": "#06191C",
+        "active": "#8CE3DE",
+        "ivory": "#F8F1E9",
+        "muted": "#C7BFC4",
+        "dim": "#928B92",
+        "rule": "#147D85"
+      },
+      "independent_listening_review": "PENDING",
+      "youtube_initial_checks": "processing at last inspection"
+    },
+    {
+      "track": "Beiraada",
+      "file": "Beiraada_Ishq_After_Dark_V2_1080p.mp4",
+      "duration_seconds": 132.0,
+      "video_duration": 132.0,
+      "resolution": "1920x1080",
+      "fps": 24,
+      "audio_packet_hash_exact": true,
+      "audio_sha256": "SHA256=d347ea73cd7589dd264707812d3031736680c5a63e09a99c19d4707bb4b6fa77",
+      "master_file_sha256": "b5d378b2b9c4125da5ba03ab53982ce2279c5534e9ec48a6c6ca9254f1e26872",
+      "mp4_sha256": "f1d914fe2b99a437e05f9af9426123e0c253959c50b96d1c325be0c75e1d2a19",
+      "lyric_lines": 13,
+      "aligned_intervals": 17,
+      "marker_checks": [
+        {
+          "seconds": 0.5,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 7.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 9.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 11.7917,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 13.6667,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 15.6667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 17.875,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 19.75,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 23.8333,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 27.6667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 29.625,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 31.5833,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 35.75,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 40.0,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 40.625,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 42.375,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 45.5417,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 47.75,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 49.625,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 51.6667,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 53.5833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 55.4167,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 57.1667,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 59.25,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 61.0417,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 62.9583,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 66.7917,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 70.7083,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 75.25,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 79.25,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 79.9583,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 80.8333,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 82.0833,
+          "expected_active": false,
+          "observed_active": false
+        },
+        {
+          "seconds": 83.125,
+          "expected_active": true,
+          "observed_active": true
+        },
+        {
+          "seconds": 107.8333,
+          "expected_active": false,
+          "observed_active": false
+        }
+      ],
+      "right_art_mean_absolute_error": 1.498,
+      "status": "Technical QA PASS; Suno alignment verified mechanically, independent full listening review pending",
+      "youtube_video_id": "K8MSiHkiouA",
+      "youtube_visibility": "private draft",
+      "upload_verified": true,
+      "thumbnail_verified": true,
+      "playlist_selection": [
+        "PLGW17hF2EooI",
+        "PLCWoIbKe7K0E"
+      ],
+      "songwriter": "Navvyn",
+      "palette": {
+        "gold": "#D59B4D",
+        "background": "#1C1005",
+        "active": "#FFDA8A",
+        "ivory": "#F8F1E9",
+        "muted": "#C7BFC4",
+        "dim": "#928B92",
+        "rule": "#D59B4D"
+      },
+      "independent_listening_review": "PENDING",
+      "youtube_initial_checks": "processing at last inspection"
+    }
+  ]
+}
