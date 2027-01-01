@@ -48,13 +48,4 @@
     };
     refresh();
   }
-  /* Ready for an approved analytics tag. No cookies, identifiers, or third-party analytics script are installed. */
-  window.dataLayer=window.dataLayer||[];
-  document.addEventListener('click',e=>{
-    const a=e.target instanceof Element?e.target.closest('a[href]'):null;if(!a)return;
-    let u;try{u=new URL(a.href)}catch{return;}
-    const platform=u.hostname==='hummm.xylyxstudios.com'?'hummm':['youtu.be','youtube.com','www.youtube.com'].includes(u.hostname)?'youtube':null;
-    if(!platform)return;
-    window.dataLayer.push({event:'release_outbound_click',platform,page_path:location.pathname,release_id:a.closest('[data-release-id]')?.dataset.releaseId||null});
-  },{capture:true});
 })();
