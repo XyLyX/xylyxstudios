@@ -1,0 +1,56 @@
+[
+  {
+    "file": "01_Tonight_We_Come_Alive_Promo_24s.mp4",
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "duration": "24.000000",
+    "audio_correlation": 0.9997074815489396,
+    "full_decode": true,
+    "size": 3729952
+  },
+  {
+    "file": "02_We_Own_The_Night_Promo_24s.mp4",
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "duration": "24.000000",
+    "audio_correlation": 0.9996601584429061,
+    "full_decode": true,
+    "size": 3796100
+  },
+  {
+    "file": "03_Beyond_The_Sky_Promo_24s.mp4",
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "duration": "24.000000",
+    "audio_correlation": 0.9995625390497634,
+    "full_decode": true,
+    "size": 3462986
+  },
+  {
+    "file": "04_Lose_Control_Promo_24s.mp4",
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "duration": "24.000000",
+    "audio_correlation": 0.9996827338063103,
+    "full_decode": true,
+    "size": 3451166
+  },
+  {
+    "file": "05_Never_Stop_Promo_24s.mp4",
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "duration": "24.000000",
+    "audio_correlation": 0.99963952237099,
+    "full_decode": true,
+    "size": 3730135
+  },
+  {
+    "file": "06_MIDNIGHT_2027_Promo_24s.mp4",
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "duration": "24.000000",
+    "audio_correlation": 0.9997055356540623,
+    "full_decode": true,
+    "size": 3549419
+  }
+]
